@@ -1,0 +1,123 @@
+# ICSI 418Y – Programming Assignment 2
+
+## README
+
+### How to Run the Application
+
+---
+
+## 1. Prerequisites
+
+Make sure the following are installed on your system:
+
+* Node.js
+* npm (comes with Node.js)
+* MongoDB Atlas account
+
+---
+
+## 2. Backend Setup (Server)
+
+1. Open a terminal
+2. Navigate to the server folder:
+
+```
+cd source_code/server
+```
+
+3. Install dependencies:
+
+```
+npm install
+```
+
+4. Create a `.env` file in the server folder and add your MongoDB connection string:
+
+```
+MONGO_URI=your_mongodb_connection_string
+```
+
+5. Start the server:
+
+```
+node server.js
+```
+
+The server will run on:
+
+```
+http://localhost:9000
+```
+
+---
+
+## 3. Frontend Setup (Client)
+
+1. Open a new terminal
+2. Navigate to the client folder:
+
+```
+cd source_code/client
+```
+
+3. Install dependencies:
+
+```
+npm install
+```
+
+4. Start the React application:
+
+```
+npm start
+```
+
+The application will run on:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 4. How to Use the Application
+
+### Signup
+
+* Click on “Signup”
+* Enter first name, last name, username, and password
+* Click Submit
+* A success message will appear
+
+### Login
+
+* Enter username and password
+* Click Login
+* If credentials are correct → “Login successful”
+* If incorrect → “Login failed”
+
+---
+
+## 5. Additional Modules Used
+
+The following additional packages were used:
+
+### Backend:
+
+* express
+* mongoose
+* cors
+* dotenv
+
+### Frontend:
+
+* axios
+* react-router-dom
+
+---
+
+## Notes
+
+* MongoDB Atlas is used as the database
+* The Users collection stores user information
+* Passwords are stored in plain text (for assignment purposes only)
